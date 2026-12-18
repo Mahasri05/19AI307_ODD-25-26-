@@ -22,8 +22,8 @@ To write a Java program that demonstrates how a NullPointerException occurs when
   ```
 /*
 Program to implement a conditional statement using Java
-Developed by: Jaisree B
-Register Number: 212224230100
+Developed by: Dharshini S
+Register Number: 212224230061
 */
 ```
 
