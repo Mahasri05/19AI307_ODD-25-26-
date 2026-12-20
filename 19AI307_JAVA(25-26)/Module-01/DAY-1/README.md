@@ -41,8 +41,8 @@ Aim: To write a Java program that reads two integer numbers from the user and pe
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: Dharshini S
-RegisterNumber:  212224230061
+Developed by: Mahasri D
+RegisterNumber:  212224002258
 */
 ```
 
