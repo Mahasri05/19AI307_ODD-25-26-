@@ -37,8 +37,8 @@ To write a Java program that uses conditional statements to determine the state 
  ```
 /*
 Program to implement a conditional statement using Java
-Developed by: 21222430061
-RegisterNumber: Dharshini S
+Developed by: 212224220058
+RegisterNumber: Mahasri D
 */
 ```
 
